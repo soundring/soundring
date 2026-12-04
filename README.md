@@ -7,7 +7,7 @@
  ##  🛠️ 技術スタック
  ### 主要スキル
 | カテゴリ | 技術スタック  | 備考 |
-| ---- | ---- | ---- | ---- |
+| ---- | ---- | ---- |
 | Mobile | Flutter / Dart | |
 | Web | Rails / Ruby | |
 | Web | React / TypeScript |  |
