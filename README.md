@@ -1,22 +1,17 @@
 # プロフィール/Profile
 
-
-![Flutter](https://img.shields.io/badge/Flutter-7_Years-02569B?style=for-the-badge&logo=flutter)
-![Rails](https://img.shields.io/badge/Rails-7_Years-CC0000?style=for-the-badge&logo=ruby-on-rails)
-![React](https://img.shields.io/badge/React-7_Years-61DAFB?style=for-the-badge&logo=react)
-
 [![My Skills](https://skillicons.dev/icons?i=flutter,dart,ruby,rails,react,typescript,js,docker,aws,firebase)](https://skillicons.dev)
 
 2019年から福岡を拠点にソフトウェアエンジニアとして活動しています。
 
  ##  🛠️ 技術スタック
  ### 主要スキル
-| カテゴリ | 技術スタック | 経験年数 | 備考 |
+| カテゴリ | 技術スタック  | 備考 |
 | ---- | ---- | ---- | ---- |
-| Mobile | Flutter / Dart | 7年 | メインスキル。アーキテクチャ設計から実装まで対応。 |
-| Web | Rails / Ruby | 7年 | バックエンドAPI構築、管理画面開発など。 |
-| Web | React / TypeScript | 7年 | フロントエンド刷新、SPA開発。 |
-| Infra/DB | Firebase / AWS | - | Cloud Firestore, Auth, Docker等を使用。 |
+| Mobile | Flutter / Dart | |
+| Web | Rails / Ruby | |
+| Web | React / TypeScript |  |
+| Infra/DB | Firebase / AWS | |
 
 ## 🔭仕事経歴
 ### ■ 業務委託案件
@@ -148,12 +143,11 @@ Flutter, Dart, Firebase (Firestore/Auth), Cloud Functions, Codemagic
 </details>
 
 
-<details><summary>🛠️ 既存のWebアプリケーションのマニュアル機能開発(2025/4~)</summary>
+<details><summary>🛠️ 既存のWebアプリケーションのマニュアル機能開発(2025/4~2026)</summary>
 
 ##### [担当業務]
-- マニュアルを見れる画面の作成
-- 管理者がマニュアルを編集できるように管理機能開発
 - Action TextとActive Storageを導入
+- マニュアル参照・管理画面構築
 
 ##### ［環境・構成］
 - DB：MariaDB
@@ -166,7 +160,7 @@ Flutter, Dart, Firebase (Firestore/Auth), Cloud Functions, Codemagic
 
 #### 📝 社内文化への貢献
 - 社内勉強会の立ち上げと運営（2020/2〜2025）
-- 5年間で約50回開催、技術共有の文化醸成に貢献
+- 5年間で約50回開催
 
 ## 🧘 仕事選びのポリシー (Work Policy)
 
@@ -175,6 +169,3 @@ Flutter, Dart, Firebase (Firestore/Auth), Cloud Functions, Codemagic
 ✅ 心理的安全性
 
 ✅ せかせかしない、まったり雰囲気
-
-
-
